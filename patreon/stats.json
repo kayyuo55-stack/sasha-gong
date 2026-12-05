@@ -1,0 +1,96 @@
+{
+  "n_posts": 3613,
+  "api_total": 3613,
+  "n_viewable": 744,
+  "n_locked": 2869,
+  "date_min": "2022-10-04",
+  "date_max": "2026-11-17",
+  "n_article_rows": 2409,
+  "n_article_primary": 2352,
+  "n_with_outlet": 479,
+  "n_unknown_outlet": 1873,
+  "n_art_viewable": 464,
+  "n_art_locked": 1888,
+  "n_episode": 747,
+  "n_other": 457,
+  "top_outlets": [
+    [
+      "WSJ",
+      110
+    ],
+    [
+      "NYT",
+      30
+    ],
+    [
+      "NY Post",
+      24
+    ],
+    [
+      "Foreign Affairs",
+      22
+    ],
+    [
+      "RealClearPolitics",
+      17
+    ],
+    [
+      "Politico",
+      17
+    ],
+    [
+      "Washington Post",
+      17
+    ],
+    [
+      "The Hill",
+      16
+    ],
+    [
+      "CNN",
+      15
+    ],
+    [
+      "City Journal",
+      14
+    ],
+    [
+      "Economist",
+      14
+    ],
+    [
+      "Newsweek",
+      12
+    ],
+    [
+      "Time",
+      8
+    ],
+    [
+      "Federalist",
+      8
+    ],
+    [
+      "Washington Examiner",
+      8
+    ]
+  ],
+  "unknown_note": "**Outlet unknown for 1873 unique articles** (79.6% of 2352). Most of these are locked posts whose titles do not name the publication, and whose public teasers did not include 來源/《Outlet》。",
+  "recent60": {
+    "in_post": 37,
+    "websearch": 17,
+    "not_found": 6,
+    "had_url_already": 37
+  },
+  "categories": {
+    "article": 1318,
+    "episode": 747,
+    "speech_video": 68,
+    "original": 2,
+    "video_other": 233,
+    "series_other": 138,
+    "audio_compilation": 2,
+    "article_audio": 1091,
+    "other": 14
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "n_patreon_episodes": 747,
+  "n_youtube_only_dates": 7,
+  "n_episode_rows": 754,
+  "n_dates": 591,
+  "n_episodes_with_matched_or_sameday_article": 404,
+  "n_episodes_with_video_title_and_url": 226,
+  "n_episodes_with_topics": 251,
+  "item_kinds": {
+    "article": 965,
+    "unmatched_topic": 903,
+    "cited_inside": 2,
+    "commentary": 1
+  },
+  "match_methods": {
+    "topic_match_B_sameday": 1,
+    "unmatched": 797,
+    "unmatched_roundup": 98,
+    "youtube_nov16_featured": 6,
+    "youtube_nov16_cited_inside": 2,
+    "youtube_nov16_short_news": 8,
+    "youtube_nov16_commentary": 1,
+    "patreon_same_day": 944,
+    "topic_match_A_d-2": 3,
+    "topic_match_A_d-3": 1,
+    "topic_match_A_d-1": 5,
+    "topic_match_A_sameday": 4,
+    "topic_match_B_d+2": 1
+  },
+  "outlet_tally_featured": [
+    [
+      "WSJ",
+      48
+    ],
+    [
+      "NYT",
+      14
+    ],
+    [
+      "RealClearPolitics",
+      12
+    ],
+    [
+      "Economist",
+      10
+    ],
+    [
+      "Foreign Affairs",
+      9
+    ],
+    [
+      "The Hill",
+      8
+    ],
+    [
+      "City Journal",
+      8
+    ],
+    [
+      "NY Post",
+      8
+    ],
+    [
+      "Washington Post",
+      7
+    ],
+    [
+      "CNN",
+      6
+    ],
+    [
+      "Politico",
+      6
+    ],
+    [
+      "FT",
+      6
+    ],
+    [
+      "Newsweek",
+      5
+    ],
+    [
+      "Bloomberg",
+      4
+    ],
+    [
+      "American Greatness",
+      4
+    ],
+    [
+      "Time",
+      4
+    ],
+    [
+      "Washington Examiner",
+      4
+    ],
+    [
+      "Washington Times",
+      4
+    ],
+    [
+      "UnHerd",
+      3
+    ],
+    [
+      "Federalist",
+      3
+    ],
+    [
+      "TomKlingenstein.com",
+      3
+    ],
+    [
+      "Fox News",
+      3
+    ],
+    [
+      "ABC",
+      3
+    ],
+    [
+      "Spectator",
+      2
+    ],
+    [
+      "Free Press",
+      2
+    ],
+    [
+      "American Conservative",
+      2
+    ],
+    [
+      "Free Beacon",
+      2
+    ],
+    [
+      "Reuters",
+      2
+    ],
+    [
+      "Foreign Policy",
+      2
+    ],
+    [
+      "State Department",
+      1
+    ],
+    [
+      "Vogue",
+      1
+    ],
+    [
+      "RealClearInvestigations",
+      1
+    ],
+    [
+      "The Times",
+      1
+    ],
+    [
+      "Cato",
+      1
+    ],
+    [
+      "New York Magazine",
+      1
+    ],
+    [
+      "SCMP",
+      1
+    ],
+    [
+      "Project Syndicate",
+      1
+    ],
+    [
+      "New Criterion",
+      1
+    ],
+    [
+      "Guardian",
+      1
+    ],
+    [
+      "Daily Wire",
+      1
+    ],
+    [
+      "Gallup",
+      1
+    ],
+    [
+      "American Spectator",
+      1
+    ],
+    [
+      "Forbes",
+      1
+    ],
+    [
+      "USA Today",
+      1
+    ],
+    [
+      "Brussels Signal",
+      1
+    ],
+    [
+      "Spiked",
+      1
+    ],
+    [
+      "ADN America",
+      1
+    ],
+    [
+      "American Prospect",
+      1
+    ],
+    [
+      "Daily Caller",
+      1
+    ],
+    [
+      "議題與內幕",
+      1
+    ],
+    [
+      "Slate",
+      1
+    ],
+    [
+      "NBC",
+      1
+    ],
+    [
+      "觀察家",
+      1
+    ],
+    [
+      "Asia Times",
+      1
+    ],
+    [
+      "BBC",
+      1
+    ],
+    [
+      "自由報",
+      1
+    ]
+  ],
+  "csv_rows": 2123,
+  "json_bytes": 576850,
+  "csv_path": "/workspace/projects/sasha-gong/patreon/distillation-by-episode.csv",
+  "json_path": "/workspace/projects/sasha-gong/patreon/distillation-by-episode.json"
+}
