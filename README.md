@@ -28,3 +28,8 @@ No captions and not attempted: QlumsjldFrw, ORu6q83CO_w, Pyc66UaHpZY, wVmPH9Kgyl
 - Upload dates for unsampled videos are approximate (yt-dlp "N years ago" → year bands); sampled ones use exact dates.
 - Sasha's own channels (每日讀報, 越讀天下) are not covered here.
 Page: https://cursor.com/canvas/store-0889277c-4eb9-492a-b32d-dc4f2de1493c/e8e438c5-736b-46d0-bb81-14e8d8068bba
+
+## Connectors
+
+- **user-Tubealfred-youtube**: read Sasha Gong / Elmer Yuen uploads for the catalog and distill.
+- Central map: `/workspace/projects/projects-index/connectors.md`
